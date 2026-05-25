@@ -1,3 +1,5 @@
-# agents/ - Harness implementations (s01-s12) + full reference (s_full)
-# Each file is self-contained and runnable: python agents/s01_agent_loop.py
+"""Backward-compatible script entrypoints.
+
+The maintained implementation lives in :mod:`agent_harness`.
+"""
 # The model is the agent. These files are the harness.
